@@ -1,0 +1,90 @@
+4.10 Compare and contrast the if single-selection statement and the while iteration statement.
+How are these two statements similar? How are they different?
+
+ans:
+The if statement and the while loop are both conditional structures used to control the flow of a program based on whether a condition is true. However, they differ in behavior: an if statement checks the condition once and executes the block only if it's true, while a while loop keeps checking the condition and repeatedly executes the block as long as the condition remains true.
+
+
+
+
+4.11 Explain what happens when a Java program attempts to divide one integer by another.
+What happens to the fractional part of the calculation? How can you avoid that outcome?
+
+ans:
+when dividing two integers, the result only includes the whole number part — anything after the decimal is discarded. To get a more accurate result that includes the decimal part, you can use data types like double or float. Alternatively, the modulo operator (%) can be used to find the remainder, but it doesn't include the decimal portion of the result. Using double or float is the best way to work with decimal values in division.
+
+
+4.12 Describe the two ways in which control statements can be combined.
+
+ans:
+Multiple control statements can be combined by placing one inside another, a concept known as nesting. This allows for more complex decision-making in your programs.
+
+
+4.13 What type of repetition would be appropriate for obtaining an input from the user until the
+user indicates there is no more input to provide? What type would be appropriate for calculating
+the factorial of 5? Briefly describe how each of these tasks could be performed.
+
+ans:
+  It can be calculated using repetition(loop).... there are two main tyoes of appriopate for calculating the factorial of 5:
+1) CENTRAL CONTROL REPITITION: its best when number of iteration is known in advance like 5, when we kniw we must mulotiply 5*4*3*2*1....
+
+2) SENTIMENTAL CONTROLED REPETITION : (WHILE LOOP)
+ this is used when the number ofiterations is not known in advance and is determined by a condition.... for factorial 5 you can simulate it with a loop that  runs while n > 0...
+
+
+
+4.14 If integers x and y are set to 7 and 3, what is the value of x after x = y++ and x = ++y?
+
+
+
+4.15 Identify and correct the errors in each of the following pieces of code. [Note: There may be
+more than one error in each piece of code.]
+a) if (age >= 65);
+ System.out.println("Age is greater than or equal to 65");
+else
+ System.out.println("Age is less than 65)";
+
+ans:
+if(age >= 65){
+ System.out.println("Age is greater than" + age);
+}
+
+else{
+System.out.println("Age is less than" + age);
+}
+
+
+b) int x == 1, total == 0;
+ while (x <= 10) {
+ total ++x;
+ System.out.println(x);
+}
+
+ans :
+ int x == 1, total == 0;
+ while (x <= 10) {
+ System.out.println(x);
+ total = total ++x;
+}
+
+c) while (x <= 100)
+ total += x;
+ ++x;
+
+ans:
+total += x;
+ while (x <= 100){
+ Syste.out.println(x)
+  total = tatal ++x;
+}
+
+d) while (y =! 0)
+ { 
+System.out.println (y);
+
+ans:
+ int y = 0
+ while (y =! 0){
+System.out.println (y);
+total = total +y;
+}
